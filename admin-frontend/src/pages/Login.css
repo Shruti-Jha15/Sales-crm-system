@@ -1,0 +1,119 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #D9D9D9;
+}
+
+.login-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 480px;
+  border: 1px solid #B1B1B1;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-logo {
+  width: 56px;
+  height: 56px;
+  background: #A7A7A7;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 auto 16px;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-header h1 {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.login-header p {
+  font-family: 'Poppins', sans-serif;
+  color: #747474;
+  font-size: 14px;
+}
+
+.login-error {
+  background: #FEF2F2;
+  border: 1px solid #FEE2E2;
+  color: #EE1D52;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 17.28px;
+  font-weight: 400;
+  color: #5E5E5E;
+}
+
+.form-group input {
+  padding: 12px 22px;
+  border: 0.94px solid #3E3E3E;
+  border-radius: 11.24px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #000000;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #000000;
+}
+
+.login-btn {
+  padding: 14px;
+  background: #D9D9D9;
+  color: #636060;
+  border: none;
+  border-radius: 15px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 4px;
+}
+
+.login-btn:hover {
+  background: #C0C0C0;
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
